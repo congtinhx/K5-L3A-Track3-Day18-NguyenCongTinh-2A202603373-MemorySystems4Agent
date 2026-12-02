@@ -4,8 +4,8 @@
 
 - Họ và tên: Nguyễn Công Tình
 - MSSV: 2A202603373
-- Link repo và commit code đã chạy: [\[ĐIỀN LINK REPO\]](https://github.com/congtinhx/K5-L3A-Track3-Day18-NguyenCongTinh-2A202603373-MemorySystems4Agent.git) — commit [ĐIỀN HASH SAU KHI COMMIT]
-- Môi trường đã chạy log trong `lab/results/`:  Python 3.13, pytest 9.1.1, tabulate 0.10.0 (bản offline, không API key).
+- Link repo và commit code đã chạy: https://github.com/congtinhx/K5-L3A-Track3-Day18-NguyenCongTinh-2A202603373-MemorySystems4Agent — commit `84bc5e3`
+- Môi trường đã chạy log trong `lab/results/`: Windows, PowerShell, 3.12.10, pytest 9.1.1, tabulate 0.10.0 (bản offline, không API key). Log đã chuyển từ UTF-16 (Tee-Object) sang UTF-8 để GitHub hiển thị đúng; nội dung không đổi.
 - Lệnh (từ root repo):
 
 ```bash
